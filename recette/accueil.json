@@ -1,0 +1,18 @@
+{
+  "accroche": "Trouvez le bien qui vous ressemble",
+  "sousTitre": "Plus de 2 000 biens dans l’Oise, la Somme et le Nord, sélectionnés par nos agences.",
+  "ctas": [
+    {
+      "libelle": "Acheter",
+      "action": "https://nicolaspineau.github.io/maisonpicarde-api/biens-vente.json"
+    },
+    {
+      "libelle": "Location",
+      "action": "https://nicolaspineau.github.io/maisonpicarde-api/biens-location.json"
+    },
+    {
+      "libelle": "Viager",
+      "action": "https://nicolaspineau.github.io/maisonpicarde-api/biens-viager.json"
+    }
+  ]
+}
